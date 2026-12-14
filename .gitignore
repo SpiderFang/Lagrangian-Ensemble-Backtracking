@@ -1,0 +1,19 @@
+# Python 與測試工具產生的本機快取
+__pycache__/
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# 執行成果與暫存（本交接版不含成果檔）
+outputs/
+work/
+
+# 系統與辦公檔
+.DS_Store
+*.docx
+
+# 本機專用／不納入版本控制
+BayTrace/
+cleanup_dryrun.txt
+cleanup_server_20261207.sh
